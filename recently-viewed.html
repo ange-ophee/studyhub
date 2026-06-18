@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyHub - Recently Viewed</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- 🧭 NAVIGATION (HCI: consistency + user control) -->
+<header class="navbar">
+    <div class="logo">StudyHub</div>
+
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="resources.html">Resources</a>
+        <a href="categories.html">Categories</a>
+        <a href="bookmarks.html">Bookmarks</a>
+        <a href="recently-viewed.html" class="active">Recently Viewed</a>
+    </nav>
+
+    <div class="ui-controls">
+        <!-- Theme toggle -->
+        <button id="themeToggle" class="icon-btn" title="Toggle Theme">
+            🌙
+        </button>
+    </div>
+</header>
+
+<section class="page-header">
+    <div>
+        <h1>Recently Viewed</h1>
+        <p id="historyCount">0 Resources Viewed</p>
+    </div>
+
+    <button id="clearHistoryBtn" class="danger-btn">
+        Clear History
+    </button>
+</section>
+
+<section class="toolbar">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search viewed resources..."
+    >
+
+    <select id="courseFilter">
+        <option value="all">All Courses</option>
+    </select>
+
+    <select id="typeFilter">
+        <option value="all">All Types</option>
+    </select>
+
+</section>
+
+<section id="historyContainer" class="resources-grid">
+
+</section>
+
+<script src="recently-viewed.js"></script>
+
+</body>
+</html>

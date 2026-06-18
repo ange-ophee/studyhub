@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>StudyHub - Categories</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="light">
+
+<!-- 🧭 NAVIGATION (HCI: consistency + user control) -->
+  <header class="navbar">
+    <div class="logo">StudyHub</div>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="resources.html">Resources</a>
+      <a href="categories.html" class="active">Categories</a>
+      <a href="bookmarks.html">Bookmarks</a>
+    </nav>
+
+    <div class="ui-controls">
+        <!-- Theme toggle -->
+        <button id="themeToggle" class="icon-btn" title="Toggle Theme">
+            🌙
+        </button>
+    </div>
+  </header>
+
+<!-- 📌 BREADCRUMB -->
+<div class="breadcrumb" id="breadcrumb">
+  Home > Categories
+</div>
+
+<!-- 📂 CATEGORY GRID VIEW -->
+<section class="section" id="categoryGrid">
+
+  <h2>Browse Categories</h2>
+
+  <div class="grid">
+
+    <div class="cat-card" onclick="openCategory('Computer Science')">
+      💻 Computer Science
+      <span>24 resources</span>
+    </div>
+
+    <div class="cat-card" onclick="openCategory('Mathematics')">
+      📊 Mathematics
+      <span>18 resources</span>
+    </div>
+
+    <div class="cat-card" onclick="openCategory('Law')">
+      ⚖️ Law
+      <span>10 resources</span>
+    </div>
+
+    <div class="cat-card" onclick="openCategory('Engineering')">
+      ⚙️ Engineering
+      <span>20 resources</span>
+    </div>
+
+    <div class="cat-card" onclick="openCategory('Languages')">
+      🗣️ Languages
+      <span>12 resources</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- 📊 CATEGORY DETAIL VIEW -->
+<section class="section hidden" id="categoryView">
+
+  <h2 id="categoryTitle"></h2>
+
+  <!-- 🎛️ SORT OPTIONS -->
+  <select id="sortSelect" onchange="sortResources()">
+    <option value="default">Sort By</option>
+    <option value="az">A - Z</option>
+    <option value="newest">Newest</option>
+    <option value="popular">Most Viewed</option>
+  </select>
+
+  <div id="categoryResources" class="grid"></div>
+
+  <button onclick="goBack()">← Back</button>
+
+</section>
+
+<script src="categories.js"></script>
+
+</body>
+</html>
